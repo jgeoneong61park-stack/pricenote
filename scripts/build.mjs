@@ -109,4 +109,5 @@ for (const p of pages) {
 fs.writeFileSync('public/sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${pages.map((p) => `<url><loc>${SITE}${p.path}</loc><lastmod>${p.lastmod}</lastmod></url>`).join('')}</urlset>`);
 fs.writeFileSync('public/robots.txt', `User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.xml\n`);
 fs.writeFileSync('public/.nojekyll', '');
+if (fs.existsSync('static')) for (const f of fs.readdirSync('static')) fs.copyFileSync('static/' + f, 'public/' + f);
 console.log('pages', pages.length, 'keyword pages', loaded.length);
