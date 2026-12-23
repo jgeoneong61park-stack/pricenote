@@ -58,4 +58,20 @@ try {
     console.log('goldbox', products.length);
   }
 } catch (e) { console.log('goldbox ERR', e.message); }
+// Resolve ads-partners image redirects to the permanent coupangcdn URL (ad blockers block ads-partners.coupang.com)
+let resolved = 0;
+for (const f of fs.readdirSync('data').filter((x) => x.endsWith('.json'))) {
+  const j = JSON.parse(fs.readFileSync('data/' + f, 'utf8'));
+  let changed = false;
+  for (const p of j.products) {
+    if (!p.image || !p.image.includes('ads-partners.coupang.com')) continue;
+    try {
+      const r = await fetch(p.image, { redirect: 'manual' });
+      const loc = r.headers.get('location');
+      if (loc && loc.includes('coupangcdn.com')) { p.image = loc; changed = true; resolved++; }
+    } catch {}
+  }
+  if (changed) fs.writeFileSync('data/' + f, JSON.stringify(j));
+}
+console.log('images resolved', resolved);
 console.log('fetched', ok);
