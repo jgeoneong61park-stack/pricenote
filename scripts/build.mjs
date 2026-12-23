@@ -6,6 +6,8 @@ const NAME = process.env.SITE_NAME || '가격비교 노트';
 const DISC = '쿠팡 파트너스 활동의 일환으로 일정액의 수수료를 제공받을 수 있습니다.';
 const { cats, keywords } = JSON.parse(fs.readFileSync('keywords.json', 'utf8'));
 const guides = JSON.parse(fs.readFileSync('guides.json', 'utf8'));
+const heroes = (() => { try { return JSON.parse(fs.readFileSync('images.json', 'utf8')); } catch { return {}; } })();
+const reviews = (() => { try { return JSON.parse(fs.readFileSync('reviews.json', 'utf8')); } catch { return {}; } })();
 
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const won = (n) => Math.round(n).toLocaleString('ko-KR') + '원';
@@ -30,6 +32,7 @@ h1{font-size:25px;line-height:1.4;margin:6px 0 8px}h2{font-size:19px;margin:34px
 ul.g{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:8px}ul.g li{background:#fff;border:1px solid #e3e6ea;border-radius:8px;padding:10px}
 details{background:#fff;border:1px solid #e3e6ea;border-radius:8px;padding:10px 14px;margin:8px 0}summary{cursor:pointer;font-weight:600}
 .box{background:#fff;border:1px solid #e3e6ea;border-radius:10px;padding:2px 18px 10px;margin:12px 0}
+figure{margin:14px 0}figure img{width:100%;max-height:340px;object-fit:cover;border-radius:10px}figcaption{font-size:12px;color:#888;margin-top:4px}.top3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:12px 0}.top3 a{display:block;background:#fff;border:1px solid #e3e6ea;border-radius:10px;padding:8px;text-decoration:none;color:#222;font-size:13px;text-align:center}.top3 img{width:100%;aspect-ratio:1;object-fit:contain;background:#fafafa;border-radius:6px}.top3 b{display:block;color:#d0201a;font-size:15px;margin-top:4px}.rv{background:#fff7f5;border:1px solid #f3d6cf;border-radius:8px;padding:8px 12px;margin-top:8px;font-size:13.5px}.rv ul{margin:4px 0 0;padding-left:18px}@media(max-width:520px){.top3{grid-template-columns:1fr}}
 footer{color:#888;font-size:12.5px;padding:24px 16px;text-align:center}.mut{color:#777;font-size:13px}@media(max-width:520px){.card .im{width:88px;height:88px}h1{font-size:22px}}`;
 
 const shell = (title, desc, path, body, ld = '') => `<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -44,10 +47,12 @@ const chips = (name) => [...new Set((name.match(SPEC) || []).map((s) => s.replac
 const brandOf = (name) => { const t = name.replace(/\[[^\]]*\]|\([^)]*\)/g, ' ').trim().split(/\s+/)[0] || ''; return t.replace(/[,，]/g, ''); };
 const imgTag = (p) => `<img src="${esc(p.image)}" alt="${esc(p.name)}" loading="lazy" width="116" height="116" referrerpolicy="no-referrer">`;
 
+const rvBlock = (p) => { const r = reviews[p.id]; if (!r || !r.cons?.length) return ''; return `<div class="rv"><b>상품평에서 자주 나온 아쉬운 점</b><ul>${r.cons.map((c) => `<li>${esc(c)}</li>`).join('')}</ul><span class="mut">쿠팡 상품평 ${r.read}개를 읽고 정리 (${esc(r.date)}). 이런 점이 마음에 걸린다면 다른 상품도 비교해 보세요.</span></div>`; };
+const chart = (ps) => { const m = Math.max(...ps.map((p) => p.price)); const rows = [...ps].sort((a, b) => a.price - b.price); const h = rows.length * 30 + 10; return `<svg viewBox="0 0 760 ${h}" width="100%" role="img" aria-label="상품별 가격 비교 막대 그래프" style="background:#fff;border:1px solid #e3e6ea;border-radius:10px">${rows.map((p, i) => { const w = Math.max(4, Math.round((p.price / m) * 360)); const nm = esc(p.name.length > 20 ? p.name.slice(0, 20) + '…' : p.name); return `<text x="10" y="${i * 30 + 25}" font-size="12" fill="#444">${nm}</text><rect x="250" y="${i * 30 + 11}" width="${w}" height="18" rx="3" fill="${p.rocket ? '#1a5fd0' : '#9aa5b5'}"/><text x="${256 + w}" y="${i * 30 + 25}" font-size="12" fill="#d0201a">${won(p.price)}</text>`; }).join('')}</svg><p class="mut">파란 막대는 로켓배송, 회색 막대는 일반 배송입니다.</p>`; };
 const card = (p, i, showRank = true) => `<div class="card"><div class="im">${imgTag(p)}</div>
 <div><h3>${showRank ? `<span class="rk">${i + 1}</span>` : ''}${esc(p.name)}</h3><div><span class="price">${won(p.price)}</span>${p.rocket ? '<span class="badge">로켓배송</span>' : ''}${p.free ? '<span class="badge">무료배송</span>' : ''}</div>
 <div>${chips(p.name).map((c) => `<span class="chip">${esc(c)}</span>`).join('')}</div>
-<a class="btn" href="${esc(p.url)}" rel="nofollow sponsored noopener" target="_blank">쿠팡에서 가격 확인</a></div></div>`;
+${rvBlock(p)}<a class="btn" href="${esc(p.url)}" rel="nofollow sponsored noopener" target="_blank">쿠팡에서 가격 확인</a></div></div>`;
 
 const jo = (w, a, b) => { const c = w.charCodeAt(w.length - 1); return c >= 0xac00 && c <= 0xd7a3 && (c - 0xac00) % 28 !== 0 ? a : b; };
 const pages = [];
@@ -103,6 +108,8 @@ function keywordPage({ k, d }) {
 <h1>${esc(k.kw)} 가격 비교 TOP ${ps.length}</h1>
 <p class="disc">${esc(DISC)}</p>
 <p class="lead">${esc(k.kw)}${jo(k.kw, '을', '를')} 찾을 때는 가격 차이가 생각보다 큽니다. 쿠팡 검색 상단에 노출된 ${ps.length}개 상품은 ${won(lo)}부터 ${won(hi)}까지 약 ${spread.toFixed(1)}배 차이가 났고, 이 중 ${rockets.length}개가 로켓배송이었습니다. 아래에서 예산대별 대표 상품과 가격 구간, 고르는 기준을 한 번에 볼 수 있습니다. (${kst(d.fetchedAt)} KST 기준)</p>
+${heroes[k.cat] ? `<figure><img src="${esc(heroes[k.cat].thumb)}" alt="${esc(k.kw)} 관련 사진" loading="lazy"><figcaption>사진: ${esc(heroes[k.cat].artist)} / ${esc(heroes[k.cat].lic)} / <a href="${esc(heroes[k.cat].page)}" rel="nofollow noopener">Wikimedia Commons</a></figcaption></figure>` : ''}
+<div class="top3">${ps.slice(0, 3).map((p) => `<a href="${esc(p.url)}" rel="nofollow sponsored noopener" target="_blank"><img src="${esc(p.image)}" alt="${esc(p.name)}" referrerpolicy="no-referrer"><span>${esc(p.name.length > 34 ? p.name.slice(0, 34) + '…' : p.name)}</span><b>${won(p.price)}</b></a>`).join('')}</div>
 <div class="sum">
 <div><span>가격대</span><b>${won(lo)} ~ ${won(hi)}</b></div>
 <div><span>중간값 / 평균</span><b>${won(med)} / ${won(avg)}</b></div>
@@ -117,6 +124,8 @@ ${cheapRocket ? `<div><span>로켓배송 최저가</span><b>${won(cheapRocket.pr
 ${cheapRocket ? `<tr><td>로켓배송 중 최저가</td><td>${esc(cheapRocket.name)}</td><td>${won(cheapRocket.price)}</td></tr>` : ''}
 </table>
 <p>가격 차이는 용량, 구성, 브랜드, 기능에 따라 생깁니다. 낮은 가격대는 기본 기능 위주인 경우가 많고, 높은 가격대는 추가 기능이나 대용량 구성이 포함되는 경우가 많습니다. 어떤 기능이 꼭 필요한지 먼저 정한 뒤 해당 가격 구간에서 비교하면 선택이 빨라집니다.</p>
+<h2>상품별 가격 그래프</h2>
+${chart(ps)}
 <h2>가격 구간 분포</h2>
 <table><tr><th>구간</th><th>가격 범위</th><th>상품 수</th></tr>
 ${bands.filter((b) => b[1].length).map((b) => `<tr><td>${b[0]}</td><td>${won(b[1][0].price)} ~ ${won(b[1][b[1].length - 1].price)}</td><td>${b[1].length}개</td></tr>`).join('')}</table>
@@ -124,6 +133,7 @@ ${topBrands.length ? `<p>상위 ${ps.length}개 중 상품명에 자주 등장�
 <h2>${esc(k.kw)} 상품 목록</h2>
 <p class="mut">쿠팡 검색 노출 순서입니다. 상품명에 적힌 규격은 아이콘으로 따로 표시했습니다.</p>
 ${ps.map((p, i) => card(p, i)).join('\n')}
+${(() => { const rv = ps.filter((p) => reviews[p.id]?.cons?.length); return rv.length ? `<h2>상품평에서 본 단점, 이런 분은 피하세요</h2><p>목록 상위 상품의 쿠팡 상품평 중 낮은 별점 후기를 읽고, 여러 사람이 반복해서 언급한 점만 정리했습니다. 아래 점이 싫으시다면 해당 상품은 다시 한번 생각해 보세요.</p><ul>${rv.map((p) => `<li><b>${esc(p.name.length > 30 ? p.name.slice(0, 30) + '…' : p.name)}</b>: ${reviews[p.id].cons.map(esc).join(' / ')}</li>`).join('')}</ul>` : ''; })()}
 <h2>${esc(k.kw)} 고르는 법</h2>
 <div class="box">${g.sections.map((s) => `<h3 style="margin-top:14px;font-size:16px">${esc(s[0])}</h3><p>${esc(s[1])}</p>`).join('')}</div>
 <h2>자주 묻는 질문</h2>
