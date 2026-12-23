@@ -1,0 +1,37 @@
+{
+ "air": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Air_Purifier_%28Levoit_LV-H133%29_%2849317867758%29.jpg/960px-Air_Purifier_%28Levoit_LV-H133%29_%2849317867758%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Air_Purifier_(Levoit_LV-H133)_(49317867758).jpg",
+  "lic": "CC BY-SA 2.0",
+  "artist": "Home Air Quality Guides",
+  "title": "Air Purifier (Levoit LV-H133) (49317867758).jpg"
+ },
+ "heat": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Electricblanket.jpg/960px-Electricblanket.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Electricblanket.jpg",
+  "lic": "Public domain",
+  "artist": "Limetolime at English Wikipedia",
+  "title": "Electricblanket.jpg"
+ },
+ "home": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Man_organizes_jars_on_wooden_shelf_in_a_storage_room.jpg/960px-Man_organizes_jars_on_wooden_shelf_in_a_storage_room.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Man_organizes_jars_on_wooden_shelf_in_a_storage_room.jpg",
+  "lic": "CC BY 2.0",
+  "artist": "Shixart1985",
+  "title": "Man organizes jars on wooden shelf in a storage room.jpg"
+ },
+ "car": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Dashcams_P1210466.JPG/960px-Dashcams_P1210466.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Dashcams_P1210466.JPG",
+  "lic": "Public domain",
+  "artist": "Fernost",
+  "title": "Dashcams P1210466.JPG"
+ },
+ "health": {
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Yoga_mat_and_water_bottle_in_a_living_room.jpg/960px-Yoga_mat_and_water_bottle_in_a_living_room.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "page": "https://commons.wikimedia.org/wiki/File:Yoga_mat_and_water_bottle_in_a_living_room.jpg",
+  "lic": "CC BY 4.0",
+  "artist": "Femivaco",
+  "title": "Yoga mat and water bottle in a living room.jpg"
+ }
+}
