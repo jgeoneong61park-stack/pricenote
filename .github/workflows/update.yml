@@ -27,11 +27,10 @@ jobs:
         with:
           node-version: 20
       - name: Fetch product data
-        if: github.event_name != 'push'
         env:
           COUPANG_ACCESS_KEY: ${{ secrets.COUPANG_ACCESS_KEY }}
           COUPANG_SECRET_KEY: ${{ secrets.COUPANG_SECRET_KEY }}
-          BATCH: '6'
+          BATCH: ${{ github.event_name == 'push' && '0' || '6' }}
         run: node scripts/fetch.mjs
       - name: Commit data
         run: |
