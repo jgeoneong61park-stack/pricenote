@@ -49,6 +49,7 @@ const card = (p, i, showRank = true) => `<div class="card"><div class="im">${img
 <div>${chips(p.name).map((c) => `<span class="chip">${esc(c)}</span>`).join('')}</div>
 <a class="btn" href="${esc(p.url)}" rel="nofollow sponsored noopener" target="_blank">쿠팡에서 가격 확인</a></div></div>`;
 
+const jo = (w, a, b) => { const c = w.charCodeAt(w.length - 1); return c >= 0xac00 && c <= 0xd7a3 && (c - 0xac00) % 28 !== 0 ? a : b; };
 const pages = [];
 const loaded = [];
 for (const k of keywords) {
@@ -93,7 +94,7 @@ function keywordPage({ k, d }) {
 
   const faqs = [
     [`${k.kw}의 평균 가격은 얼마인가요?`, `${md(d.fetchedAt)} 기준 쿠팡 검색 상위 ${ps.length}개 상품의 평균 가격은 약 ${won(avg)}, 중간값은 ${won(med)}입니다. 가장 저렴한 상품은 ${won(lo)}, 가장 비싼 상품은 ${won(hi)}이며 가격 차이는 약 ${spread.toFixed(1)}배입니다.`],
-    [`${k.kw}은 로켓배송 상품이 많나요?`, `상위 ${ps.length}개 중 ${rockets.length}개가 로켓배송이고, ${frees.length}개가 무료배송입니다.${cheapRocket ? ` 로켓배송 상품 중 가장 저렴한 가격은 ${won(cheapRocket.price)}입니다.` : ''} 배송 조건은 쿠폰이나 회원 여부에 따라 달라질 수 있으니 상품 페이지에서 확인하세요.`],
+    [`${k.kw}${jo(k.kw, '은', '는')} 로켓배송 상품이 많나요?`, `상위 ${ps.length}개 중 ${rockets.length}개가 로켓배송이고, ${frees.length}개가 무료배송입니다.${cheapRocket ? ` 로켓배송 상품 중 가장 저렴한 가격은 ${won(cheapRocket.price)}입니다.` : ''} 배송 조건은 쿠폰이나 회원 여부에 따라 달라질 수 있으니 상품 페이지에서 확인하세요.`],
     ...g.faq,
     ['표시된 가격은 실시간인가요?', `아닙니다. ${kst(d.fetchedAt)}(KST)에 가져온 값이며 쿠팡의 가격은 수시로 바뀝니다. 와우 회원 할인이나 쿠폰이 적용되면 실제 결제 금액이 다를 수 있습니다.`],
   ];
@@ -101,7 +102,7 @@ function keywordPage({ k, d }) {
   const body = `<p class="mut"><a href="${SITE}/">홈</a> › <a href="${SITE}/c/${k.cat}/">${esc(cat.name)}</a></p>
 <h1>${esc(k.kw)} 가격 비교 TOP ${ps.length}</h1>
 <p class="disc">${esc(DISC)}</p>
-<p class="lead">${esc(k.kw)}을(를) 찾을 때는 가격 차이가 생각보다 큽니다. 쿠팡 검색 상단에 노출된 ${ps.length}개 상품은 ${won(lo)}부터 ${won(hi)}까지 약 ${spread.toFixed(1)}배 차이가 났고, 이 중 ${rockets.length}개가 로켓배송이었습니다. 아래에서 예산대별 대표 상품과 가격 구간, 고르는 기준을 한 번에 볼 수 있습니다. (${kst(d.fetchedAt)} KST 기준)</p>
+<p class="lead">${esc(k.kw)}${jo(k.kw, '을', '를')} 찾을 때는 가격 차이가 생각보다 큽니다. 쿠팡 검색 상단에 노출된 ${ps.length}개 상품은 ${won(lo)}부터 ${won(hi)}까지 약 ${spread.toFixed(1)}배 차이가 났고, 이 중 ${rockets.length}개가 로켓배송이었습니다. 아래에서 예산대별 대표 상품과 가격 구간, 고르는 기준을 한 번에 볼 수 있습니다. (${kst(d.fetchedAt)} KST 기준)</p>
 <div class="sum">
 <div><span>가격대</span><b>${won(lo)} ~ ${won(hi)}</b></div>
 <div><span>중간값 / 평균</span><b>${won(med)} / ${won(avg)}</b></div>
