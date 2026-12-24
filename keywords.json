@@ -1,398 +1,583 @@
 {
- "cats": {
-  "air": {
-   "name": "공기·환경 가전",
-   "tips": [
-    "적용 면적(㎡)이 사용하는 방 크기보다 넉넉한지 확인하세요. 원룸은 보통 20㎡ 안팎입니다.",
-    "필터 교체 주기와 교체 필터 가격을 함께 보세요. 본체가 싸도 필터 비용이 누적됩니다.",
-    "침실에 둘 제품은 최저 풍량 단계의 소음(dB) 표기를 확인하세요.",
-    "가습기는 세척 입구가 넓은지, 제습기는 물통 용량과 연속 배수 가능 여부를 확인하세요."
-   ]
-  },
-  "heat": {
-   "name": "난방·방한용품",
-   "tips": [
-    "소비전력(W)을 확인하세요. 전기요금은 사용 시간과 소비전력에 비례합니다.",
-    "과열 방지 장치와 KC 인증 표시가 있는지 확인하세요.",
-    "전기장판류는 크기(1인용·2인용)와 세탁 가능 여부가 선택 기준입니다.",
-    "온풍기·히터는 전원 연결 방식과 전도 방지 기능을 확인하세요."
-   ]
-  },
-  "kitchen": {
-   "name": "주방가전",
-   "tips": [
-    "인원수에 맞는 용량(인용, 리터)을 고르세요. 1인 가구는 작은 용량이 보관과 세척에 유리합니다.",
-    "내솥·내부 코팅 재질과 세척 가능 부품 여부를 확인하세요.",
-    "소비전력과 콘센트 사용 환경(멀티탭 용량)을 확인하세요.",
-    "소모품이 있다면 교체 가격과 재고를 함께 보세요."
-   ]
-  },
-  "clean": {
-   "name": "청소·세탁용품",
-   "tips": [
-    "무선 제품은 배터리 사용 시간과 교체 가능 여부를 확인하세요.",
-    "흡입력 수치는 측정 기준이 제조사마다 달라 단순 비교가 어렵습니다. 바닥 재질(마루, 카펫)에 맞는 구성품을 보세요.",
-    "소모품(필터, 걸레, 먼지봉투)의 가격과 구입 편의성을 보세요.",
-    "수납 크기와 충전 거치대 설치 방식을 확인하세요."
-   ]
-  },
-  "desk": {
-   "name": "책상·PC 주변기기",
-   "tips": [
-    "책상 폭과 모니터 크기를 먼저 재고 제품 규격과 비교하세요.",
-    "장시간 사용한다면 높이·각도 조절 범위를 확인하세요.",
-    "키보드·마우스는 연결 방식(유선, 블루투스, 무선 리시버)과 배터리 방식을 확인하세요.",
-    "재질과 하중(최대 하중) 표기를 확인하세요."
-   ]
-  },
-  "home": {
-   "name": "수납·생활용품",
-   "tips": [
-    "설치할 공간의 가로·세로·높이를 먼저 측정하세요.",
-    "최대 하중과 재질을 확인하세요.",
-    "조립이 필요한 제품은 공구 포함 여부와 조립 난이도 정보를 확인하세요.",
-    "같은 규격을 추가 구매할 수 있는지 확인하면 나중에 확장하기 좋습니다."
-   ]
-  },
-  "car": {
-   "name": "차량용품",
-   "tips": [
-    "차종과 연식에 호환되는지 적합 차종 표기를 먼저 확인하세요.",
-    "전원 방식(시거잭, USB, 배터리)을 확인하세요.",
-    "설치가 필요한 제품은 직접 설치 가능한지, 장착 비용이 따로 드는지 보세요.",
-    "소모품 교체 주기를 확인하세요."
-   ]
-  },
-  "health": {
-   "name": "헬스·건강용품",
-   "tips": [
-    "사용 공간과 보관 공간 크기를 먼저 확인하세요.",
-    "최대 하중과 사용 가능 체중 범위를 확인하세요.",
-    "층간소음이 걱정되면 매트나 소음 저감 구성을 함께 보세요.",
-    "건강 관련 제품은 효능 표기보다 인증·규격 표시를 확인하세요."
-   ]
-  }
- },
- "keywords": [
-  {
-   "cat": "air",
-   "slug": "small-air-purifier-studio",
-   "kw": "원룸 소형 공기청정기"
-  },
-  {
-   "cat": "air",
-   "slug": "bedroom-air-purifier-quiet",
-   "kw": "침실 저소음 공기청정기"
-  },
-  {
-   "cat": "air",
-   "slug": "pet-air-purifier",
-   "kw": "반려동물 공기청정기"
-  },
-  {
-   "cat": "air",
-   "slug": "air-purifier-filter",
-   "kw": "공기청정기 교체 필터"
-  },
-  {
-   "cat": "air",
-   "slug": "humidifier-easy-clean",
-   "kw": "세척 쉬운 가습기"
-  },
-  {
-   "cat": "air",
-   "slug": "ultrasonic-humidifier-baby",
-   "kw": "신생아 가습기"
-  },
-  {
-   "cat": "air",
-   "slug": "dehumidifier-small",
-   "kw": "소형 제습기 원룸"
-  },
-  {
-   "cat": "air",
-   "slug": "dehumidifier-winter-condensation",
-   "kw": "겨울 결로 제습기"
-  },
-  {
-   "cat": "heat",
-   "slug": "electric-blanket-single",
-   "kw": "1인용 전기장판"
-  },
-  {
-   "cat": "heat",
-   "slug": "electric-blanket-washable",
-   "kw": "세탁 가능 전기요"
-  },
-  {
-   "cat": "heat",
-   "slug": "mini-heater-desk",
-   "kw": "사무실 책상 미니 히터"
-  },
-  {
-   "cat": "heat",
-   "slug": "carbon-heater-home",
-   "kw": "가정용 카본 히터"
-  },
-  {
-   "cat": "heat",
-   "slug": "heated-socks-insole",
-   "kw": "발열 양말 발난로"
-  },
-  {
-   "cat": "heat",
-   "slug": "usb-hand-warmer",
-   "kw": "충전식 손난로"
-  },
-  {
-   "cat": "heat",
-   "slug": "heated-slippers",
-   "kw": "발열 슬리퍼"
-  },
-  {
-   "cat": "heat",
-   "slug": "door-draft-stopper",
-   "kw": "문틈 바람막이 방풍"
-  },
-  {
-   "cat": "kitchen",
-   "slug": "rice-cooker-1-2-person",
-   "kw": "1~2인용 전기밥솥"
-  },
-  {
-   "cat": "kitchen",
-   "slug": "air-fryer-small",
-   "kw": "1인 가구 에어프라이어"
-  },
-  {
-   "cat": "kitchen",
-   "slug": "air-fryer-oven-large",
-   "kw": "대용량 오븐형 에어프라이어"
-  },
-  {
-   "cat": "kitchen",
-   "slug": "electric-kettle-small",
-   "kw": "소형 전기포트"
-  },
-  {
-   "cat": "kitchen",
-   "slug": "toaster-compact",
-   "kw": "자취 토스터기"
-  },
-  {
-   "cat": "kitchen",
-   "slug": "handheld-blender",
-   "kw": "핸드블렌더 이유식"
-  },
-  {
-   "cat": "kitchen",
-   "slug": "coffee-grinder-hand",
-   "kw": "수동 커피 그라인더"
-  },
-  {
-   "cat": "kitchen",
-   "slug": "water-purifier-countertop",
-   "kw": "설치 없는 정수기"
-  },
-  {
-   "cat": "clean",
-   "slug": "cordless-vacuum-light",
-   "kw": "가벼운 무선청소기"
-  },
-  {
-   "cat": "clean",
-   "slug": "cordless-vacuum-pet-hair",
-   "kw": "반려동물 털 무선청소기"
-  },
-  {
-   "cat": "clean",
-   "slug": "robot-vacuum-low-price",
-   "kw": "가성비 로봇청소기"
-  },
-  {
-   "cat": "clean",
-   "slug": "steam-mop-home",
-   "kw": "가정용 스팀청소기"
-  },
-  {
-   "cat": "clean",
-   "slug": "drying-rack-folding",
-   "kw": "접이식 빨래건조대"
-  },
-  {
-   "cat": "clean",
-   "slug": "laundry-net-set",
-   "kw": "세탁망 세트"
-  },
-  {
-   "cat": "clean",
-   "slug": "mattress-cleaner-mite",
-   "kw": "침구 진드기 청소기"
-  },
-  {
-   "cat": "clean",
-   "slug": "dehumidifier-closet",
-   "kw": "옷장 습기제거제"
-  },
-  {
-   "cat": "desk",
-   "slug": "monitor-stand-height",
-   "kw": "높이조절 모니터받침대"
-  },
-  {
-   "cat": "desk",
-   "slug": "footrest-desk",
-   "kw": "책상 발받침대"
-  },
-  {
-   "cat": "desk",
-   "slug": "quiet-keyboard",
-   "kw": "저소음 무소음 키보드"
-  },
-  {
-   "cat": "desk",
-   "slug": "ergonomic-mouse",
-   "kw": "손목 편한 버티컬 마우스"
-  },
-  {
-   "cat": "desk",
-   "slug": "laptop-stand-aluminum",
-   "kw": "접이식 노트북 거치대"
-  },
-  {
-   "cat": "desk",
-   "slug": "desk-lamp-eye",
-   "kw": "눈 편한 LED 스탠드"
-  },
-  {
-   "cat": "desk",
-   "slug": "wrist-rest-keyboard",
-   "kw": "키보드 손목 받침대"
-  },
-  {
-   "cat": "desk",
-   "slug": "cable-organizer-desk",
-   "kw": "책상 전선 정리함"
-  },
-  {
-   "cat": "home",
-   "slug": "slim-storage-cart",
-   "kw": "틈새 수납 슬림 카트"
-  },
-  {
-   "cat": "home",
-   "slug": "vacuum-storage-bags",
-   "kw": "압축팩 옷 수납"
-  },
-  {
-   "cat": "home",
-   "slug": "shoe-rack-slim",
-   "kw": "좁은 현관 신발장"
-  },
-  {
-   "cat": "home",
-   "slug": "hanger-set-slim",
-   "kw": "미끄럼 방지 옷걸이"
-  },
-  {
-   "cat": "home",
-   "slug": "bathroom-shelf-no-drill",
-   "kw": "타공 없는 욕실 선반"
-  },
-  {
-   "cat": "home",
-   "slug": "curtain-blackout",
-   "kw": "암막 커튼 원룸"
-  },
-  {
-   "cat": "home",
-   "slug": "bed-riser-storage",
-   "kw": "침대 밑 수납 박스"
-  },
-  {
-   "cat": "home",
-   "slug": "mattress-topper-single",
-   "kw": "싱글 매트리스 토퍼"
-  },
-  {
-   "cat": "car",
-   "slug": "car-vacuum-portable",
-   "kw": "차량용 무선 청소기"
-  },
-  {
-   "cat": "car",
-   "slug": "car-phone-holder",
-   "kw": "차량용 핸드폰 거치대"
-  },
-  {
-   "cat": "car",
-   "slug": "dashcam-2ch",
-   "kw": "2채널 블랙박스"
-  },
-  {
-   "cat": "car",
-   "slug": "car-tire-inflator",
-   "kw": "휴대용 차량 공기주입기"
-  },
-  {
-   "cat": "car",
-   "slug": "car-jump-starter",
-   "kw": "차량용 점프스타터"
-  },
-  {
-   "cat": "car",
-   "slug": "car-seat-cushion-winter",
-   "kw": "자동차 방석 겨울용"
-  },
-  {
-   "cat": "car",
-   "slug": "windshield-cover-frost",
-   "kw": "앞유리 성에 방지 커버"
-  },
-  {
-   "cat": "car",
-   "slug": "car-trunk-organizer",
-   "kw": "트렁크 정리함"
-  },
-  {
-   "cat": "health",
-   "slug": "yoga-mat-thick",
-   "kw": "층간소음 두꺼운 요가매트"
-  },
-  {
-   "cat": "health",
-   "slug": "home-training-dumbbell",
-   "kw": "가정용 조절식 덤벨"
-  },
-  {
-   "cat": "health",
-   "slug": "pull-up-bar-door",
-   "kw": "문틀 철봉"
-  },
-  {
-   "cat": "health",
-   "slug": "foam-roller",
-   "kw": "근막 이완 폼롤러"
-  },
-  {
-   "cat": "health",
-   "slug": "massage-gun-light",
-   "kw": "가벼운 마사지건"
-  },
-  {
-   "cat": "health",
-   "slug": "posture-corrector",
-   "kw": "거북목 자세 교정"
-  },
-  {
-   "cat": "health",
-   "slug": "jump-rope-indoor",
-   "kw": "실내 줄넘기"
-  },
-  {
-   "cat": "health",
-   "slug": "walking-pad-home",
-   "kw": "가정용 워킹패드"
-  }
- ]
+  "cats": {
+    "air": {
+      "name": "공기·환경 가전",
+      "tips": [
+        "적용 면적(㎡)이 사용하는 방 크기보다 넉넉한지 확인하세요. 원룸은 보통 20㎡ 안팎입니다.",
+        "필터 교체 주기와 교체 필터 가격을 함께 보세요. 본체가 싸도 필터 비용이 누적됩니다.",
+        "침실에 둘 제품은 최저 풍량 단계의 소음(dB) 표기를 확인하세요.",
+        "가습기는 세척 입구가 넓은지, 제습기는 물통 용량과 연속 배수 가능 여부를 확인하세요."
+      ]
+    },
+    "heat": {
+      "name": "난방·방한용품",
+      "tips": [
+        "소비전력(W)을 확인하세요. 전기요금은 사용 시간과 소비전력에 비례합니다.",
+        "과열 방지 장치와 KC 인증 표시가 있는지 확인하세요.",
+        "전기장판류는 크기(1인용·2인용)와 세탁 가능 여부가 선택 기준입니다.",
+        "온풍기·히터는 전원 연결 방식과 전도 방지 기능을 확인하세요."
+      ]
+    },
+    "kitchen": {
+      "name": "주방가전",
+      "tips": [
+        "인원수에 맞는 용량(인용, 리터)을 고르세요. 1인 가구는 작은 용량이 보관과 세척에 유리합니다.",
+        "내솥·내부 코팅 재질과 세척 가능 부품 여부를 확인하세요.",
+        "소비전력과 콘센트 사용 환경(멀티탭 용량)을 확인하세요.",
+        "소모품이 있다면 교체 가격과 재고를 함께 보세요."
+      ]
+    },
+    "clean": {
+      "name": "청소·세탁용품",
+      "tips": [
+        "무선 제품은 배터리 사용 시간과 교체 가능 여부를 확인하세요.",
+        "흡입력 수치는 측정 기준이 제조사마다 달라 단순 비교가 어렵습니다. 바닥 재질(마루, 카펫)에 맞는 구성품을 보세요.",
+        "소모품(필터, 걸레, 먼지봉투)의 가격과 구입 편의성을 보세요.",
+        "수납 크기와 충전 거치대 설치 방식을 확인하세요."
+      ]
+    },
+    "desk": {
+      "name": "책상·PC 주변기기",
+      "tips": [
+        "책상 폭과 모니터 크기를 먼저 재고 제품 규격과 비교하세요.",
+        "장시간 사용한다면 높이·각도 조절 범위를 확인하세요.",
+        "키보드·마우스는 연결 방식(유선, 블루투스, 무선 리시버)과 배터리 방식을 확인하세요.",
+        "재질과 하중(최대 하중) 표기를 확인하세요."
+      ]
+    },
+    "home": {
+      "name": "수납·생활용품",
+      "tips": [
+        "설치할 공간의 가로·세로·높이를 먼저 측정하세요.",
+        "최대 하중과 재질을 확인하세요.",
+        "조립이 필요한 제품은 공구 포함 여부와 조립 난이도 정보를 확인하세요.",
+        "같은 규격을 추가 구매할 수 있는지 확인하면 나중에 확장하기 좋습니다."
+      ]
+    },
+    "car": {
+      "name": "차량용품",
+      "tips": [
+        "차종과 연식에 호환되는지 적합 차종 표기를 먼저 확인하세요.",
+        "전원 방식(시거잭, USB, 배터리)을 확인하세요.",
+        "설치가 필요한 제품은 직접 설치 가능한지, 장착 비용이 따로 드는지 보세요.",
+        "소모품 교체 주기를 확인하세요."
+      ]
+    },
+    "health": {
+      "name": "헬스·건강용품",
+      "tips": [
+        "사용 공간과 보관 공간 크기를 먼저 확인하세요.",
+        "최대 하중과 사용 가능 체중 범위를 확인하세요.",
+        "층간소음이 걱정되면 매트나 소음 저감 구성을 함께 보세요.",
+        "건강 관련 제품은 효능 표기보다 인증·규격 표시를 확인하세요."
+      ]
+    }
+  },
+  "keywords": [
+    {
+      "cat": "air",
+      "slug": "small-air-purifier-studio",
+      "kw": "원룸 소형 공기청정기"
+    },
+    {
+      "cat": "air",
+      "slug": "bedroom-air-purifier-quiet",
+      "kw": "침실 저소음 공기청정기"
+    },
+    {
+      "cat": "air",
+      "slug": "pet-air-purifier",
+      "kw": "반려동물 공기청정기"
+    },
+    {
+      "cat": "air",
+      "slug": "air-purifier-filter",
+      "kw": "공기청정기 교체 필터"
+    },
+    {
+      "cat": "air",
+      "slug": "humidifier-easy-clean",
+      "kw": "세척 쉬운 가습기"
+    },
+    {
+      "cat": "air",
+      "slug": "ultrasonic-humidifier-baby",
+      "kw": "신생아 가습기"
+    },
+    {
+      "cat": "air",
+      "slug": "dehumidifier-small",
+      "kw": "소형 제습기 원룸"
+    },
+    {
+      "cat": "air",
+      "slug": "dehumidifier-winter-condensation",
+      "kw": "겨울 결로 제습기"
+    },
+    {
+      "cat": "heat",
+      "slug": "electric-blanket-single",
+      "kw": "1인용 전기장판"
+    },
+    {
+      "cat": "heat",
+      "slug": "electric-blanket-washable",
+      "kw": "세탁 가능 전기요"
+    },
+    {
+      "cat": "heat",
+      "slug": "mini-heater-desk",
+      "kw": "사무실 책상 미니 히터"
+    },
+    {
+      "cat": "heat",
+      "slug": "carbon-heater-home",
+      "kw": "가정용 카본 히터"
+    },
+    {
+      "cat": "heat",
+      "slug": "heated-socks-insole",
+      "kw": "발열 양말 발난로"
+    },
+    {
+      "cat": "heat",
+      "slug": "usb-hand-warmer",
+      "kw": "충전식 손난로"
+    },
+    {
+      "cat": "heat",
+      "slug": "heated-slippers",
+      "kw": "발열 슬리퍼"
+    },
+    {
+      "cat": "heat",
+      "slug": "door-draft-stopper",
+      "kw": "문틈 바람막이 방풍"
+    },
+    {
+      "cat": "kitchen",
+      "slug": "rice-cooker-1-2-person",
+      "kw": "1~2인용 전기밥솥"
+    },
+    {
+      "cat": "kitchen",
+      "slug": "air-fryer-small",
+      "kw": "1인 가구 에어프라이어"
+    },
+    {
+      "cat": "kitchen",
+      "slug": "air-fryer-oven-large",
+      "kw": "대용량 오븐형 에어프라이어"
+    },
+    {
+      "cat": "kitchen",
+      "slug": "electric-kettle-small",
+      "kw": "소형 전기포트"
+    },
+    {
+      "cat": "kitchen",
+      "slug": "toaster-compact",
+      "kw": "자취 토스터기"
+    },
+    {
+      "cat": "kitchen",
+      "slug": "handheld-blender",
+      "kw": "핸드블렌더 이유식"
+    },
+    {
+      "cat": "kitchen",
+      "slug": "coffee-grinder-hand",
+      "kw": "수동 커피 그라인더"
+    },
+    {
+      "cat": "kitchen",
+      "slug": "water-purifier-countertop",
+      "kw": "설치 없는 정수기"
+    },
+    {
+      "cat": "clean",
+      "slug": "cordless-vacuum-light",
+      "kw": "가벼운 무선청소기"
+    },
+    {
+      "cat": "clean",
+      "slug": "cordless-vacuum-pet-hair",
+      "kw": "반려동물 털 무선청소기"
+    },
+    {
+      "cat": "clean",
+      "slug": "robot-vacuum-low-price",
+      "kw": "가성비 로봇청소기"
+    },
+    {
+      "cat": "clean",
+      "slug": "steam-mop-home",
+      "kw": "가정용 스팀청소기"
+    },
+    {
+      "cat": "clean",
+      "slug": "drying-rack-folding",
+      "kw": "접이식 빨래건조대"
+    },
+    {
+      "cat": "clean",
+      "slug": "laundry-net-set",
+      "kw": "세탁망 세트"
+    },
+    {
+      "cat": "clean",
+      "slug": "mattress-cleaner-mite",
+      "kw": "침구 진드기 청소기"
+    },
+    {
+      "cat": "clean",
+      "slug": "dehumidifier-closet",
+      "kw": "옷장 습기제거제"
+    },
+    {
+      "cat": "desk",
+      "slug": "monitor-stand-height",
+      "kw": "높이조절 모니터받침대"
+    },
+    {
+      "cat": "desk",
+      "slug": "footrest-desk",
+      "kw": "책상 발받침대"
+    },
+    {
+      "cat": "desk",
+      "slug": "quiet-keyboard",
+      "kw": "저소음 무소음 키보드"
+    },
+    {
+      "cat": "desk",
+      "slug": "ergonomic-mouse",
+      "kw": "손목 편한 버티컬 마우스"
+    },
+    {
+      "cat": "desk",
+      "slug": "laptop-stand-aluminum",
+      "kw": "접이식 노트북 거치대"
+    },
+    {
+      "cat": "desk",
+      "slug": "desk-lamp-eye",
+      "kw": "눈 편한 LED 스탠드"
+    },
+    {
+      "cat": "desk",
+      "slug": "wrist-rest-keyboard",
+      "kw": "키보드 손목 받침대"
+    },
+    {
+      "cat": "desk",
+      "slug": "cable-organizer-desk",
+      "kw": "책상 전선 정리함"
+    },
+    {
+      "cat": "home",
+      "slug": "slim-storage-cart",
+      "kw": "틈새 수납 슬림 카트"
+    },
+    {
+      "cat": "home",
+      "slug": "vacuum-storage-bags",
+      "kw": "압축팩 옷 수납"
+    },
+    {
+      "cat": "home",
+      "slug": "shoe-rack-slim",
+      "kw": "좁은 현관 신발장"
+    },
+    {
+      "cat": "home",
+      "slug": "hanger-set-slim",
+      "kw": "미끄럼 방지 옷걸이"
+    },
+    {
+      "cat": "home",
+      "slug": "bathroom-shelf-no-drill",
+      "kw": "타공 없는 욕실 선반"
+    },
+    {
+      "cat": "home",
+      "slug": "curtain-blackout",
+      "kw": "암막 커튼 원룸"
+    },
+    {
+      "cat": "home",
+      "slug": "bed-riser-storage",
+      "kw": "침대 밑 수납 박스"
+    },
+    {
+      "cat": "home",
+      "slug": "mattress-topper-single",
+      "kw": "싱글 매트리스 토퍼"
+    },
+    {
+      "cat": "car",
+      "slug": "car-vacuum-portable",
+      "kw": "차량용 무선 청소기"
+    },
+    {
+      "cat": "car",
+      "slug": "car-phone-holder",
+      "kw": "차량용 핸드폰 거치대"
+    },
+    {
+      "cat": "car",
+      "slug": "dashcam-2ch",
+      "kw": "2채널 블랙박스"
+    },
+    {
+      "cat": "car",
+      "slug": "car-tire-inflator",
+      "kw": "휴대용 차량 공기주입기"
+    },
+    {
+      "cat": "car",
+      "slug": "car-jump-starter",
+      "kw": "차량용 점프스타터"
+    },
+    {
+      "cat": "car",
+      "slug": "car-seat-cushion-winter",
+      "kw": "자동차 방석 겨울용"
+    },
+    {
+      "cat": "car",
+      "slug": "windshield-cover-frost",
+      "kw": "앞유리 성에 방지 커버"
+    },
+    {
+      "cat": "car",
+      "slug": "car-trunk-organizer",
+      "kw": "트렁크 정리함"
+    },
+    {
+      "cat": "health",
+      "slug": "yoga-mat-thick",
+      "kw": "층간소음 두꺼운 요가매트"
+    },
+    {
+      "cat": "health",
+      "slug": "home-training-dumbbell",
+      "kw": "가정용 조절식 덤벨"
+    },
+    {
+      "cat": "health",
+      "slug": "pull-up-bar-door",
+      "kw": "문틀 철봉"
+    },
+    {
+      "cat": "health",
+      "slug": "foam-roller",
+      "kw": "근막 이완 폼롤러"
+    },
+    {
+      "cat": "health",
+      "slug": "massage-gun-light",
+      "kw": "가벼운 마사지건"
+    },
+    {
+      "cat": "health",
+      "slug": "posture-corrector",
+      "kw": "거북목 자세 교정"
+    },
+    {
+      "cat": "health",
+      "slug": "jump-rope-indoor",
+      "kw": "실내 줄넘기"
+    },
+    {
+      "cat": "health",
+      "slug": "walking-pad-home",
+      "kw": "가정용 워킹패드"
+    },
+    {
+      "cat": "air",
+      "slug": "air-purifier-car",
+      "kw": "차량용 공기청정기"
+    },
+    {
+      "cat": "air",
+      "slug": "humidifier-aroma-desk",
+      "kw": "책상 위 미니 가습기"
+    },
+    {
+      "cat": "air",
+      "slug": "air-circulator-silent",
+      "kw": "저소음 서큘레이터"
+    },
+    {
+      "cat": "air",
+      "slug": "humidity-meter",
+      "kw": "실내 온습도계"
+    },
+    {
+      "cat": "heat",
+      "slug": "electric-blanket-double",
+      "kw": "2인용 전기장판"
+    },
+    {
+      "cat": "heat",
+      "slug": "hot-water-bag",
+      "kw": "보온 물주머니 핫팩"
+    },
+    {
+      "cat": "heat",
+      "slug": "neck-warmer-heated",
+      "kw": "전기 찜질 목도리"
+    },
+    {
+      "cat": "heat",
+      "slug": "window-insulation-film",
+      "kw": "창문 단열 뽁뽁이"
+    },
+    {
+      "cat": "heat",
+      "slug": "small-fan-heater-bathroom",
+      "kw": "욕실 미니 온풍기"
+    },
+    {
+      "cat": "kitchen",
+      "slug": "induction-single",
+      "kw": "1구 인덕션"
+    },
+    {
+      "cat": "kitchen",
+      "slug": "mini-rice-cooker-lunch",
+      "kw": "도시락 보온 밥통"
+    },
+    {
+      "cat": "kitchen",
+      "slug": "soymilk-maker-small",
+      "kw": "두유 제조기"
+    },
+    {
+      "cat": "kitchen",
+      "slug": "food-dehydrator-home",
+      "kw": "가정용 식품 건조기"
+    },
+    {
+      "cat": "kitchen",
+      "slug": "vacuum-food-sealer",
+      "kw": "진공 포장기 가정용"
+    },
+    {
+      "cat": "clean",
+      "slug": "robot-mop-wet",
+      "kw": "물걸레 로봇청소기"
+    },
+    {
+      "cat": "clean",
+      "slug": "window-cleaner-magnet",
+      "kw": "양면 자석 유리창 닦이"
+    },
+    {
+      "cat": "clean",
+      "slug": "laundry-basket-folding",
+      "kw": "접이식 빨래 바구니"
+    },
+    {
+      "cat": "clean",
+      "slug": "shoe-dryer",
+      "kw": "신발 건조기"
+    },
+    {
+      "cat": "desk",
+      "slug": "standing-desk-converter",
+      "kw": "책상 위 스탠딩 데스크"
+    },
+    {
+      "cat": "desk",
+      "slug": "webcam-1080",
+      "kw": "1080p 웹캠"
+    },
+    {
+      "cat": "desk",
+      "slug": "monitor-light-bar",
+      "kw": "모니터 라이트바"
+    },
+    {
+      "cat": "desk",
+      "slug": "usb-hub-multiport",
+      "kw": "멀티포트 USB 허브"
+    },
+    {
+      "cat": "desk",
+      "slug": "mouse-pad-large",
+      "kw": "대형 장패드"
+    },
+    {
+      "cat": "home",
+      "slug": "laundry-basket-slim",
+      "kw": "틈새 빨래 바구니"
+    },
+    {
+      "cat": "home",
+      "slug": "door-hook-organizer",
+      "kw": "도어 후크 수납"
+    },
+    {
+      "cat": "home",
+      "slug": "drawer-organizer-set",
+      "kw": "서랍 칸막이 정리함"
+    },
+    {
+      "cat": "home",
+      "slug": "kids-room-mat",
+      "kw": "층간소음 놀이방 매트"
+    },
+    {
+      "cat": "home",
+      "slug": "fabric-wardrobe-simple",
+      "kw": "조립식 간이 옷장"
+    },
+    {
+      "cat": "car",
+      "slug": "car-air-freshener-diffuser",
+      "kw": "차량용 방향제 디퓨저"
+    },
+    {
+      "cat": "car",
+      "slug": "car-wiper-winter",
+      "kw": "겨울용 와이퍼"
+    },
+    {
+      "cat": "car",
+      "slug": "car-sunshade-folding",
+      "kw": "접이식 차량 햇빛가리개"
+    },
+    {
+      "cat": "car",
+      "slug": "car-wireless-charger",
+      "kw": "차량용 무선 충전 거치대"
+    },
+    {
+      "cat": "health",
+      "slug": "balance-board",
+      "kw": "밸런스 보드"
+    },
+    {
+      "cat": "health",
+      "slug": "resistance-band-set",
+      "kw": "튜빙 밴드 세트"
+    },
+    {
+      "cat": "health",
+      "slug": "kettlebell-home",
+      "kw": "가정용 케틀벨"
+    },
+    {
+      "cat": "health",
+      "slug": "eye-massager",
+      "kw": "눈 마사지기"
+    },
+    {
+      "cat": "health",
+      "slug": "smart-scale-body",
+      "kw": "체지방 체중계"
+    }
+  ]
 }
