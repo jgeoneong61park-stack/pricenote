@@ -578,6 +578,56 @@
       "cat": "health",
       "slug": "smart-scale-body",
       "kw": "체지방 체중계"
+    },
+    {
+      "cat": "air",
+      "slug": "humid-large",
+      "kw": "대용량 가습기"
+    },
+    {
+      "cat": "heat",
+      "slug": "mini-fan-heater",
+      "kw": "가정용 소형 온풍기"
+    },
+    {
+      "cat": "kitchen",
+      "slug": "microwave-container",
+      "kw": "전자레인지 용기 세트"
+    },
+    {
+      "cat": "clean",
+      "slug": "electric-spin-brush",
+      "kw": "전동 청소 브러시"
+    },
+    {
+      "cat": "desk",
+      "slug": "foldable-laptop-desk",
+      "kw": "접이식 노트북 책상"
+    },
+    {
+      "cat": "home",
+      "slug": "mold-remover-gel",
+      "kw": "곰팡이 제거제 젤"
+    },
+    {
+      "cat": "car",
+      "slug": "snow-chain-spray",
+      "kw": "자동차 스노우체인"
+    },
+    {
+      "cat": "health",
+      "slug": "ab-roller",
+      "kw": "복근 롤러"
+    },
+    {
+      "cat": "kitchen",
+      "slug": "air-fryer-liner",
+      "kw": "에어프라이어 종이호일"
+    },
+    {
+      "cat": "home",
+      "slug": "mini-dryer",
+      "kw": "소형 빨래 건조기"
     }
   ]
 }
