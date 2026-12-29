@@ -628,6 +628,36 @@
       "cat": "home",
       "slug": "mini-dryer",
       "kw": "소형 빨래 건조기"
+    },
+    {
+      "cat": "heat",
+      "slug": "hot-pack-reusable",
+      "kw": "손난로 충전식"
+    },
+    {
+      "cat": "kitchen",
+      "slug": "electric-kettle",
+      "kw": "전기 주전자 무선"
+    },
+    {
+      "cat": "kitchen",
+      "slug": "rice-cooker-small",
+      "kw": "미니 전기밥솥"
+    },
+    {
+      "cat": "home",
+      "slug": "humidifier-ultrasonic",
+      "kw": "가습기 대용량"
+    },
+    {
+      "cat": "clean",
+      "slug": "window-cleaner-vacuum",
+      "kw": "무선 청소기 핸디"
+    },
+    {
+      "cat": "car",
+      "slug": "car-snow-brush",
+      "kw": "차량용 성에 제거 브러시"
     }
   ]
 }
